@@ -1,0 +1,7 @@
+-- psql settings for dadbod queries run from Neovim (db_guard points PSQLRC here).
+\set QUIET 1
+\x auto
+\pset null '∅'
+\pset linestyle unicode
+\pset border 2
+\set QUIET 0

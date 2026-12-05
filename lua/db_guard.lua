@@ -188,6 +188,8 @@ local function start_tunnel(c)
 end
 
 function M.setup()
+    -- Only dadbod's psql uses this rc; terminal psql keeps ~/.psqlrc.
+    vim.env.PSQLRC = vim.fn.stdpath("config") .. "/psqlrc"
     M.connections = load_connections()
     local dbs = {}
     for _, c in ipairs(M.connections) do
